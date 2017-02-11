@@ -1,4 +1,4 @@
-![images](/wpbones/wptables/wiki/images/screenshot-3.png)
+[![images](/wpbones/wptables/wiki/images/screenshot-3.png)](/wpbones/wptables/wiki/images/screenshot-3.png)
 
 ```php
 <?php
