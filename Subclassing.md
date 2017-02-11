@@ -1,4 +1,6 @@
 
+![images](/wpbones/wptables/wiki/images/screenshot-1.png)
+
 ```php
 <?php
 
