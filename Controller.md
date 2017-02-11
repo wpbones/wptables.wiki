@@ -50,13 +50,14 @@ class ExampleTableController extends Controller
     }
 
     $table = WPTable::name( 'Books' )
-           ->columns(
-             [
-               'id'          => 'Name',
-               'description' => 'Description',
-             ]
-           )
-           ->setItems( $items );
+                    ->title( 'My Awesome Books' )
+                    ->columns(
+                      [
+                        'id'          => 'Name',
+                        'description' => 'Description',
+                      ]
+                    )
+                    ->setItems( $items );
 
     return WPKirk()
       ->view( 'dashboard.table' )
