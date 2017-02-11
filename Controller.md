@@ -1,4 +1,4 @@
-![controller]()
+![images](/wpbones/wptables/wiki/images/screenshot-2.png)
 
 ```php
 <?php
